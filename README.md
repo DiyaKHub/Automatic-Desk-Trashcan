@@ -123,7 +123,3 @@ else {
 When an object is detected within 15 centimeters, the Arduino commands the servo motor to move between two angular positions.
 
 If the object is outside the specified range, the servo is commanded to return to 180°.
-
-## Project Images
-
-![Arduino Automatic Trash Can](Auto%20TrashCan.png)
